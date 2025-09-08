@@ -1,0 +1,78 @@
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.exe.config
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.exe
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.pdb
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.Form1.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.Properties.Resources.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.GenerateResource.cache
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.CoreCompileInputs.cache
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.exe
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.pdb
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.ThongTinSv.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCha.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormDoiMatKhau.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.dll
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.GridView.dll
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.UI.dll
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\TelerikCommon.dll
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.xml
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.GridView.xml
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.UI.xml
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCapNhapLop.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormThongtinSv.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.exe.licenses
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.CopyComplete
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTaoLop.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormGiaoVienCn.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormKhoaHoc.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTaoSvExcel.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.AssemblyReference.cache
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormKyLuat.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormHocBong.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemHocBong.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemKyLuat.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTinhTrang.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemNganh.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemLop.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.Scheduler.dll
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.Scheduler.xml
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormDoiLop.resources
+D:\Dự án C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCapNhapNganh.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.exe.config
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.exe
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\QuanLiHoSoSinhVien.pdb
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.dll
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.GridView.dll
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.Scheduler.dll
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.UI.dll
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\TelerikCommon.dll
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.xml
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.GridView.xml
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.Scheduler.xml
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\bin\Debug\Telerik.WinControls.UI.xml
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.AssemblyReference.cache
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.Form1.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCapNhapLop.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCapNhapNganh.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormCha.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormDoiLop.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormDoiMatKhau.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormGiaoVienCn.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormHocBong.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormKhoaHoc.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormKyLuat.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTaoLop.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTaoSvExcel.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormThongtinSv.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemHocBong.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemKyLuat.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemLop.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTimKiemNganh.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.FormTinhTrang.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.Properties.Resources.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.ThongTinSv.resources
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.GenerateResource.cache
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.exe.licenses
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.CoreCompileInputs.cache
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.csproj.CopyComplete
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.exe
+D:\C#\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\QuanLiHoSoSinhVien\obj\Debug\QuanLiHoSoSinhVien.pdb

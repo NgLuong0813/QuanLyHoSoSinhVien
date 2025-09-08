@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{11CD60D7-0988-471B-9F5A-D491506C899F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuanLiHoSoSinhVien</RootNamespace>
+    <AssemblyName>QuanLiHoSoSinhVien</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>E:\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.WinControls, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <HintPath>..\lib\RCWF\2024.1.312.40.Trial\Telerik.WinControls.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.WinControls.GridView, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <HintPath>..\lib\RCWF\2024.1.312.40.Trial\Telerik.WinControls.GridView.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.WinControls.Scheduler, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <HintPath>..\lib\RCWF\2024.1.312.40.Trial\Telerik.WinControls.Scheduler.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Telerik.WinControls.UI, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <HintPath>..\lib\RCWF\2024.1.312.40.Trial\Telerik.WinControls.UI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="TelerikCommon, Version=2024.1.312.40, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL">
+      <HintPath>..\lib\RCWF\2024.1.312.40.Trial\TelerikCommon.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCapNhapLop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCapNhapLop.Designer.cs">
+      <DependentUpon>FormCapNhapLop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCapNhapNganh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCapNhapNganh.Designer.cs">
+      <DependentUpon>FormCapNhapNganh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCha.Designer.cs">
+      <DependentUpon>FormCha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDoiLop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDoiLop.Designer.cs">
+      <DependentUpon>FormDoiLop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDoiMatKhau.Designer.cs">
+      <DependentUpon>FormDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGiaoVienCn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGiaoVienCn.Designer.cs">
+      <DependentUpon>FormGiaoVienCn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormHocBong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormHocBong.Designer.cs">
+      <DependentUpon>FormHocBong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormKhoaHoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKhoaHoc.Designer.cs">
+      <DependentUpon>FormKhoaHoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormKyLuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKyLuat.Designer.cs">
+      <DependentUpon>FormKyLuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTaoLop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTaoLop.Designer.cs">
+      <DependentUpon>FormTaoLop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTaoSvExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTaoSvExcel.Designer.cs">
+      <DependentUpon>FormTaoSvExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormThongtinSv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormThongtinSv.Designer.cs">
+      <DependentUpon>FormThongtinSv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTimKiemHocBong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTimKiemHocBong.Designer.cs">
+      <DependentUpon>FormTimKiemHocBong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTimKiemKyLuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTimKiemKyLuat.Designer.cs">
+      <DependentUpon>FormTimKiemKyLuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTimKiemLop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTimKiemLop.Designer.cs">
+      <DependentUpon>FormTimKiemLop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTimKiemNganh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTimKiemNganh.Designer.cs">
+      <DependentUpon>FormTimKiemNganh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTinhTrang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTinhTrang.Designer.cs">
+      <DependentUpon>FormTinhTrang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KetNoiSql.cs" />
+    <Compile Include="KhoaHoc_Khoa.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Settings1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings1.settings</DependentUpon>
+    </Compile>
+    <Compile Include="SinhVien.cs" />
+    <Compile Include="ThongTinSv.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ThongTinSv.Designer.cs">
+      <DependentUpon>ThongTinSv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserLogin.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCapNhapLop.resx">
+      <DependentUpon>FormCapNhapLop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCapNhapNganh.resx">
+      <DependentUpon>FormCapNhapNganh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCha.resx">
+      <DependentUpon>FormCha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDoiLop.resx">
+      <DependentUpon>FormDoiLop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDoiMatKhau.resx">
+      <DependentUpon>FormDoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGiaoVienCn.resx">
+      <DependentUpon>FormGiaoVienCn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormHocBong.resx">
+      <DependentUpon>FormHocBong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormKhoaHoc.resx">
+      <DependentUpon>FormKhoaHoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormKyLuat.resx">
+      <DependentUpon>FormKyLuat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTaoLop.resx">
+      <DependentUpon>FormTaoLop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTaoSvExcel.resx">
+      <DependentUpon>FormTaoSvExcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormThongtinSv.resx">
+      <DependentUpon>FormThongtinSv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTimKiemHocBong.resx">
+      <DependentUpon>FormTimKiemHocBong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTimKiemKyLuat.resx">
+      <DependentUpon>FormTimKiemKyLuat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTimKiemLop.resx">
+      <DependentUpon>FormTimKiemLop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTimKiemNganh.resx">
+      <DependentUpon>FormTimKiemNganh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTinhTrang.resx">
+      <DependentUpon>FormTinhTrang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ThongTinSv.resx">
+      <DependentUpon>ThongTinSv.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Settings1.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings1.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="img\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\anhteachTo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dscshdchsd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search-People-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\59a769c6e753150d4c42.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit-validated-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\telegram-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\878894e23373c72d9e62.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system-database-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chart-search-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete-file-icon %281%29.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
